@@ -1,0 +1,11 @@
+{
+  "id": "05d3cbe7-eefe-4546-a708-42f216490ec1",
+  "name": "Untitled world",
+  "createdAt": "2026-11-16T03:02:24.531Z",
+  "updatedAt": "2026-11-16T03:02:24.537Z",
+  "files": {
+    "index.html": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>New World</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#254450,#111923 65%);color:#f5f2e9;font:16px system-ui}.card{text-align:center;padding:34px;max-width:480px}.orb{width:110px;height:110px;margin:0 auto 25px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff4c5,#f4b876 28%,#9b5b81 62%,#243b64);box-shadow:0 0 60px #f8c07988;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px)}}button{border:1px solid #ffffff55;background:#ffffff16;color:white;padding:12px 18px;border-radius:30px;cursor:pointer}#count{color:#eacb9a}</style><main class=\"card\"><div class=\"orb\"></div><h1>A small world, just beginning.</h1><p>Click the star to make a wish.</p><button id=\"wish\">✦ Make a wish</button><p id=\"count\">0 wishes</p></main><script>let n=0;document.querySelector('#wish').onclick=()=>document.querySelector('#count').textContent=++n+' wishes';</script></html>"
+  },
+  "messages": [],
+  "assets": []
+}

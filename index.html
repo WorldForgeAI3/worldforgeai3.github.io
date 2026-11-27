@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b"><meta name="description" content="Enter the Worldforge universe.">
+  <title>WORLDFORGE AI — A universe of your own</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="firebase-config.js"></script>
+</head>
+<body>
+  <header class="site-header" id="header"><a class="brand" href="#home" aria-label="Worldforge home">WORLD<span>FORGE</span><i>®</i></a><nav aria-label="Main navigation"><a href="#home" data-page="home">Home</a><a href="#games" data-page="games">Games</a><a class="create" href="studio.html">Create</a><a href="#community" data-page="community">Community</a><a href="#plans" data-page="plans">Plans</a></nav><a class="signin" href="login.html">Sign in <span>↗</span></a><button class="menu-toggle" aria-label="Open menu">☰</button></header>
+  <main id="app">
+    <section class="journey" id="home" aria-label="Worldforge cinematic journey"><div class="journey-sticky">
+      <video class="city-film" id="cityFilm" src="worldforge-city.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+      <div class="fallback-scene" aria-hidden="true"></div><div class="film-shade"></div><div class="grain"></div>
+      <div class="frame-line frame-left"></div><div class="frame-line frame-right"></div><div class="scene-counter"><span id="sceneNum">01</span><i></i><span>06</span><b id="sceneName">A NEW WORLD</b></div>
+      <div class="hero-copy scene-copy" data-scene="0"><p class="eyebrow"><span></span> A WORLD WITHOUT LIMITS</p><h1>WORLD<br><em>FORGE</em><small>AI</small></h1><p class="hero-sub">The next great universe<br>is the one you make.</p></div>
+      <div class="copy-block scene-copy" data-scene="1"><p class="eyebrow">01 / THE CITY</p><h2>ENTER<br>THE <em>UNKNOWN.</em></h2></div>
+      <div class="copy-block scene-copy" data-scene="2"><p class="eyebrow">02 / OPEN WORLDS</p><h2>An entire universe<br>of experiences.<br><em>One place to explore.</em></h2></div>
+      <div class="copy-block scene-copy" data-scene="3"><p class="eyebrow">03 / GO FURTHER</p><h2>Explore beyond<br>the <em>ordinary.</em></h2></div>
+      <div class="copy-block scene-copy" data-scene="4"><p class="eyebrow">04 / YOUR NEXT CHAPTER</p><h2>Your next adventure<br><em>begins here.</em></h2></div>
+      <div class="end-card scene-copy" data-scene="5"><p class="eyebrow"><span></span> THE WORLD IS YOURS</p><h2>WANT TO MAKE<br>YOUR <em>OWN WORLD?</em></h2><p>Discover new experiences, imagine your own universe, and prepare to bring your ideas to life with WORLDFORGE AI.</p><div class="actions"><a class="button button-light" href="#games" data-page="games">EXPLORE GAMES <span>↗</span></a><a class="button button-outline" href="#create" data-page="create">CREATE YOUR WORLD <span>↗</span></a></div></div>
+      <div class="scroll-hint" id="scrollHint"><span>SCROLL TO DESCEND</span><i></i></div><div class="progress-track"><i id="progress"></i></div>
+    </div></section>
+  </main>
+  <div class="page-layer" id="pageLayer" hidden></div>
+  <script src="app.js" defer></script>
+</body></html>

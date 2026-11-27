@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <title>Sign In — WORLDFORGE AI</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <a class="home-link" href="index.html" aria-label="Back to Worldforge home"><span aria-hidden="true">←</span> BACK TO WORLD</a>
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <section class="auth-card" aria-live="polite">
+      <a class="wordmark" href="index.html">WORLD<span>FORGE</span><small>AI</small></a>
+      <p class="kicker">A WORLD WITHOUT LIMITS</p>
+      <h1 id="panelTitle">ENTER YOUR WORLD</h1>
+      <p class="subtitle" id="panelSubtitle">Choose how you want to continue.</p>
+      <div class="status" id="status" role="status" aria-live="polite" hidden></div>
+
+      <section class="panel" id="providerPanel">
+        <div class="provider-list">
+          <button class="provider google" data-provider="google" type="button"><img src="google.png" alt="" class="provider-logo"><span>Continue with Google</span></button>
+          <button class="provider facebook" data-provider="facebook" type="button"><img src="facebook.png" alt="" class="provider-logo"><span>Continue with Facebook</span></button>
+          <button class="provider github" data-provider="github" type="button"><img src="github.png" alt="" class="provider-logo"><span>Continue with GitHub</span></button>
+          <button class="provider apple" data-provider="apple" type="button"><img src="apple.png" alt="" class="provider-logo"><span>Continue with Apple</span></button>
+          <button class="provider email" id="emailEntry" type="button"><img src="email.png" alt="" class="provider-logo"><span>Continue with Email</span></button>
+          <button class="provider guest" data-provider="guest" type="button"><img src="guest.png" alt="" class="provider-logo"><span>Continue as Guest</span></button>
+        </div>
+        <p class="legal-note">By continuing, you agree to WORLDFORGE AI’s terms and privacy policy.</p>
+      </section>
+
+      <section class="panel" id="emailPanel" hidden>
+        <form id="signInForm" novalidate>
+          <label>Email address<input id="signInEmail" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Password<span class="password-wrap"><input id="signInPassword" type="password" autocomplete="current-password" placeholder="Your password" required minlength="6"><button class="show-password" type="button" data-toggle-password="signInPassword" aria-label="Show password">SHOW</button></span></label>
+          <button class="text-link forgot" type="button" id="forgotEntry">Forgot password?</button>
+          <button class="primary-action" type="submit">SIGN IN <span>↗</span></button>
+        </form>
+        <p class="switch-copy">New to Worldforge? <button class="text-link" type="button" id="registerEntry">Create account</button></p>
+        <button class="back-button" type="button" data-back>← &nbsp; Back to login options</button>
+      </section>
+
+      <section class="panel" id="registerPanel" hidden>
+        <form id="registerForm" novalidate>
+          <label>Full name<input id="registerName" type="text" autocomplete="name" placeholder="Your name" required maxlength="80"></label>
+          <label>Email address<input id="registerEmail" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Password<span class="password-wrap"><input id="registerPassword" type="password" autocomplete="new-password" placeholder="At least 6 characters" required minlength="6"><button class="show-password" type="button" data-toggle-password="registerPassword" aria-label="Show password">SHOW</button></span></label>
+          <label>Confirm password<input id="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter your password" required minlength="6"></label>
+          <button class="primary-action" type="submit">CREATE ACCOUNT <span>↗</span></button>
+        </form>
+        <p class="switch-copy">Already have an account? <button class="text-link" type="button" id="signInEntry">Sign in</button></p>
+        <button class="back-button" type="button" data-back>← &nbsp; Back to login options</button>
+      </section>
+
+      <section class="panel" id="resetPanel" hidden>
+        <form id="resetForm" novalidate>
+          <label>Email address<input id="resetEmail" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <button class="primary-action" type="submit">SEND RESET LINK <span>↗</span></button>
+        </form>
+        <button class="back-button" type="button" data-back>← &nbsp; Back to login options</button>
+      </section>
+
+      <section class="panel profile-panel" id="profilePanel" hidden>
+        <div class="identity-summary"><span>ACCOUNT NAME</span><strong id="profileName"></strong><span>ACCOUNT EMAIL</span><strong id="profileEmail"></strong></div>
+        <form id="profileForm" novalidate>
+          <label>Username<input id="profileUsername" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" placeholder="your_username" required><small class="field-help" id="usernameHelp">Use lowercase letters, numbers, and underscores only. No spaces.</small></label>
+          <p class="privacy-note" id="guestUsernameNotice" hidden></p>
+          <label>Date of birth<input id="profileDob" type="date" autocomplete="bday" required></label>
+          <p class="privacy-note">These details are only held on this page for now. They will not be saved.</p>
+          <button class="primary-action" type="submit">CONTINUE <span>↗</span></button>
+        </form>
+        <button class="back-button" type="button" data-profile-signout>← &nbsp; SIGN OUT</button>
+      </section>
+
+      <section class="panel account-panel" id="accountPanel" hidden>
+        <div class="avatar" id="accountAvatar">W</div>
+        <p class="account-name" id="accountName"></p><p class="account-type" id="accountType"></p>
+        <a class="primary-action home-action" href="index.html">RETURN TO WORLDFORGE <span>↗</span></a>
+        <button class="back-button signout" id="signOut" type="button">SIGN OUT</button>
+      </section>
+      <div class="bottom-rule"><span></span><small>BUILD THE WORLD YOU WANT TO SEE</small><span></span></div>
+    </section>
+    <footer class="auth-footer">© WORLDFORGE AI <span>•</span> YOUR NEXT CHAPTER STARTS HERE</footer>
+  </main>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="login.js"></script>
+</body>
+</html>
